@@ -172,7 +172,7 @@ class HomePage extends StatelessWidget {
 
                           // Mengambil foto dari folder assets/images.
                           backgroundImage: const AssetImage(
-                            'assets/images/foto_profil.jpeg',
+                            'assets/images/Fahmi.jpg',
                           ),
                         ),
                       ),
@@ -186,7 +186,7 @@ class HomePage extends StatelessWidget {
 
                       // Menampilkan nama menggunakan font default.
                       // Tidak menggunakan fontSize atau fontWeight.
-                      const Text('MARCELL JUNIAR WIJAYA'),
+                      const Text('FAHMI HARTANTO'),
 
                       // Jarak nama dan NIM mengikuti rumus.
                       // Hasilnya adalah 8.
@@ -228,12 +228,9 @@ class HomePage extends StatelessWidget {
                       // Semua teks menggunakan font default Flutter.
                       // Teks panjang akan otomatis turun ke baris baru.
                       const Text(
-                        'SAYA SUKA TERBANG, PESAWAT JET PRIBADI '
-                        'YANG SAYA SUKA GLOBAL 5000, HELIKOPTER '
-                        'YANG SAYA SUKA SIKORSKY UH-60M BLACK-HAWK, '
-                        'JET TEMPUR YANG SAYA SUKA F22 A10 F15EX '
-                        'EAGLE 2 DAN F35, JET COMMERCIAL YANG SAYA '
-                        'SUKA A320, A380, DAN A350',
+                        'SAYA SUKA BELAJAR '
+                        'SAYA SUKA MEMBACA '
+                        'SAYA SUKA TANTANGAN',
                       ),
 
                       // Memberikan jarak sebelum tombol GitHub.
@@ -254,7 +251,7 @@ class HomePage extends StatelessWidget {
                         icon: Icons.code,
 
                         // Link GitHub pribadi mahasiswa.
-                        url: 'https://github.com/Marwij505',
+                        url: 'https://github.com/MIKSU995',
 
                         // Tinggi tombol mengikuti rumus NIM.
                         // Hasilnya adalah 40.
